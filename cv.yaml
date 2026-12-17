@@ -1,0 +1,71 @@
+cv:
+  name: Patrick Lei
+  location: Chestnut Hill, MA
+  email: patrick.lei@bc.edu
+  website: https://plei99.github.io
+  sections:
+    positions_held:
+      - company: Shanghai Center for Mathematical Sciences
+        position: Postdoc
+        start_date: 2026-09
+        end_date: present
+        location: Shanghai
+      - company: Boston College
+        position: Visiting Assistant Professor
+        start_date: 2025-07
+        end_date: 2026-06
+        location: Chestnut Hill, MA
+    education:
+      - institution: Columbia University
+        area: Mathematics
+        degree: Ph.D.
+        start_date: 2020-09
+        end_date: 2025-05
+        location: New York, NY
+        summary: |
+          Advisor: Chiu-chu Melissa Liu
+      - institution: University of Massachusetts Amherst
+        area: Mathematics, Computer Science
+        degree: B.S.
+        start_date: 2017-09
+        end_date: 2020-05
+        location: Amherst, MA
+        summary: |
+          Advisor: Paul Hacking
+    publications_and_preprints:
+      - title: "Higher genus Gromov-Witten theory of one-parameter Calabi-Yau threefolds II: Feynman rule and anomaly equations"
+        authors:
+          - Patrick Lei
+        venue: arXiv preprint
+        date: 2024-12
+        link: https://arxiv.org/abs/2412.06527    
+      - title: "Higher-genus Gromov-Witten theory of one-parameter Calabi-Yau threefolds I: Polynomiality"
+        authors:
+          - Patrick Lei
+        venue: arXiv preprint
+        date: 2024-09
+        link: https://arxiv.org/abs/2409.11659    
+      - title: MSP theory for smooth Calabi-Yau threefolds in weighted $$bb(P)^4$$
+        authors:
+          - Patrick Lei
+        venue: arXiv preprint
+        date: 2024-09
+        link: https://arxiv.org/abs/2409.11660
+    invited_talks:
+      - name: 
+    teaching:
+      - name: Linear Algebra
+        location: Boston College
+        date: Fall 2025
+      - name: Linear Algebra
+        location: Columbia University
+        date: Summer 2024
+      - name: Undergraduate seminar on quantum information theory
+        location: Columbia University
+        date: Spring 2024
+      - name: Undergraduate seminar on toric varieties
+        location: Columbia University
+        date: Fall 2023
+      - name: Calculus II
+        location: Columbia University
+        date: Spring 2023
