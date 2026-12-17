@@ -5,6 +5,11 @@ cv:
   website: https://plei99.github.io
   sections:
     positions_held:
+      - company: Shanghai Center for Mathematical Sciences
+        position: Postdoc
+        start_date: 2026-09
+        end_date: present
+        location: Shanghai
       - company: Boston College
         position: Visiting Assistant Professor
         start_date: 2025-07
@@ -47,9 +52,13 @@ cv:
         date: 2024-09
         url: https://arxiv.org/abs/2409.11660
     invited_talks:
+      - name: "Summer school on log GLSM and advances in enumerative geometry"
+        location: Sichuan University, Meishan campus
+        start_date: 2026-07-20
+        end_date: 2026-07-31
       - name: "Quantum Geometry: from Invariants to Categories, and back"
         location: Institute of Mathematical Sciences, Shanghai Tech University
-        date: 2026-07-06
+        date: 2026-07-07
       - name: AMS Eastern Sectional Meeting
         location: Boston College
         date: 2026-03-28
